@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chômage au Maroc - Analyse et Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">Chômage Maroc</div>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#causes">Causes</a></li>
+                <li><a href="#consequences">Conséquences</a></li>
+                <li><a href="#statistiques">Statistiques</a></li>
+                <li><a href="#solutions">Solutions</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#" id="logoutBtn" class="logout-link">Déconnexion</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- User Info Bar -->
+    <div class="user-info-bar">
+        <div class="container">
+            <span id="userGreeting"></span>
+        </div>
+    </div>
+
+    <!-- Header Principal -->
+    <header class="hero" id="accueil">
+        <div class="hero-content">
+            <h1>Le Chômage au Maroc</h1>
+            <p class="slogan">Comprendre, Analyser, Trouver des Solutions</p>
+            <p class="description">Le chômage reste l'un des défis majeurs auxquels fait face le Maroc. Ce site vous propose une analyse complète des causes, conséquences et solutions possibles.</p>
+            <button class="cta-button">En Savoir Plus</button>
+        </div>
+    </header>
+
+    <!-- Section Causes -->
+    <section class="section" id="causes">
+        <div class="container">
+            <h2>Les Causes du Chômage</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <h3>📚 Déficit de Formation</h3>
+                    <p>Manque d'adéquation entre les compétences enseignées et les besoins du marché du travail.</p>
+                </div>
+                <div class="card">
+                    <h3>🏭 Faiblesse Industrielle</h3>
+                    <p>Secteur industriel peu développé et concentration économique limitée.</p>
+                </div>
+                <div class="card">
+                    <h3>📱 Transition Digitale</h3>
+                    <p>Manque d'adaptation aux nouvelles technologies et transformation numérique.</p>
+                </div>
+                <div class="card">
+                    <h3>🌍 Exode Rural</h3>
+                    <p>Migration vers les villes sans opportunités d'emploi suffisantes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Conséquences -->
+    <section class="section alternate" id="consequences">
+        <div class="container">
+            <h2>Les Conséquences</h2>
+            <div class="impact-list">
+                <div class="impact-item">
+                    <h3>💔 Impact Social</h3>
+                    <p>Augmentation de la pauvreté, inégalités sociales et frustration au sein de la jeunesse.</p>
+                </div>
+                <div class="impact-item">
+                    <h3>🧠 Fuite des Cerveaux</h3>
+                    <p>Migration des talents vers l'étranger en quête de meilleures opportunités.</p>
+                </div>
+                <div class="impact-item">
+                    <h3>💰 Impact Économique</h3>
+                    <p>Réduction des revenus fiscaux et augmentation des dépenses sociales.</p>
+                </div>
+                <div class="impact-item">
+                    <h3>⚖️ Instabilité Politique</h3>
+                    <p>Potentiel d'instabilité politique et mouvements sociaux.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Statistiques -->
+    <section class="section" id="statistiques">
+        <div class="container">
+            <h2>Statistiques Clés</h2>
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="stat-number">8.5%</div>
+                    <p>Taux de chômage national</p>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">22%</div>
+                    <p>Chômage chez les jeunes (15-24 ans)</p>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">2M+</div>
+                    <p>Demandeurs d'emploi</p>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">45%</div>
+                    <p>Proportion de femmes au chômage</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Solutions -->
+    <section class="section alternate" id="solutions">
+        <div class="container">
+            <h2>Solutions Proposées</h2>
+            <div class="solutions-grid">
+                <div class="solution-card">
+                    <h3>🎓 Réforme de l'Éducation</h3>
+                    <p>Adapter les programmes scolaires aux demandes du marché et promouvoir l'entrepreneuriat dès le lycée.</p>
+                </div>
+                <div class="solution-card">
+                    <h3>🤝 Partenariats Publics-Privés</h3>
+                    <p>Collaboration entre gouvernement et secteur privé pour créer des emplois durables.</p>
+                </div>
+                <div class="solution-card">
+                    <h3>💼 Soutien à l'Entrepreneuriat</h3>
+                    <p>Faciliter l'accès au crédit et accompagner les jeunes entrepreneurs.</p>
+                </div>
+                <div class="solution-card">
+                    <h3>🚀 Investissement dans le Digital</h3>
+                    <p>Développer l'économie numérique et les secteurs innovants.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section class="section" id="contact">
+        <div class="container">
+            <h2>Nous Contacter</h2>
+            <form class="contact-form">
+                <input type="text" placeholder="Votre nom" required>
+                <input type="email" placeholder="Votre email" required>
+                <textarea placeholder="Votre message" rows="5" required></textarea>
+                <button type="submit" class="submit-btn">Envoyer</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Analyse du Chômage au Maroc. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="auth.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
